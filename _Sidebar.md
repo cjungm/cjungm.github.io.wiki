@@ -1,4 +1,4 @@
   - <h1><a href="./Home">Home</a></h1>
-  - [<h1>AWS</h1>](./AWS)
-    - [<h2>Glue</h2>](./Glue)
-      - [<h3>Glue Spark Property</h3>](./Glue-Spark-Property)
+  - <h1><a href="./AWS">AWS</a></h1>
+    - <h2><a href="./Glue">Glue</a></h2>
+      - <h3><a href="./Glue-Spark-Property">Glue Spark Property</a></h3>
