@@ -38,13 +38,13 @@ Glue Spark UI
 
 - v 2.0 (App name 과 달리 2.0이 맞습니다.)
 
-  ![v_2.0_core](../../Images/Glue/v_2.0_core.png)
+  ![v_2 0_core](https://user-images.githubusercontent.com/48304104/164983925-92ed8708-fe8d-4294-b4ca-ccf96cc4c849.png)
 
   > spark.default.parallelism = Core 수  *  **Worker 수**
 
 - v 3.0
 
-  ![v_3.0_core](../../Images/Glue/v_3.0_core.png)
+  ![v_3 0_core](https://user-images.githubusercontent.com/48304104/164983933-592c5f94-0100-4bf3-8baf-b4a007b25ede.png)
 
   > spark.default.parallelism = Core 수  *  **Executor 수**
 
