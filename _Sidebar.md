@@ -3,6 +3,6 @@
 <ul>
     <li><h2><a href="./Glue">Glue</a></h2></li>
     <ul>
-        <li<h3><a href="./Glue-Spark-Property">Glue Spark Property</a></h3></li>
+        <li><a href="./Glue-Spark-Property">Glue Spark Property</a></li>
     </ul>
 <ul>
