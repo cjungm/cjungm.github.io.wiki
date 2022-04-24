@@ -1,4 +1,4 @@
   * [Home](./Home)
   * [AWS](./AWS)
-    * [Glue](./AWS/Glue)
-      - [Glue Spark Property](./AWS/Glue/Glue-Spark-Property)
+    * [Glue](./Glue)
+      - [Glue Spark Property](./Glue-Spark-Property)
