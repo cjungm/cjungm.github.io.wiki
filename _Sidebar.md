@@ -1,4 +1,4 @@
-  - <h1>[Home](./Home)</h1>
+  - [<h1>Home</h1>](./Home)
   - [AWS](./AWS)
     - [Glue](./Glue)
       - [Glue Spark Property](./Glue-Spark-Property)
